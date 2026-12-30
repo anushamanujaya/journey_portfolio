@@ -1,0 +1,1 @@
+Extract the entire ZIP and open index.html in a browser. Keep all assets together. For hosting, put index.html and its sibling files and folders at the site root. Choose Try prototype and Show hotspots to explore connected controls. The demos simulate the design flows without sending any payments or bookings. They do not require Figma.
