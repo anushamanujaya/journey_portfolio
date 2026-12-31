@@ -146,7 +146,7 @@ function route(back=false){
   else if(was&&hash==='work'&&lastList)restore(lastList);
   else{
    if(hash==='top')filter('all');
-   const el=document.getElementById(['about','process','contact','work','main'].includes(hash)?hash:'top');
+   const el=document.getElementById(['about','process','experience','contact','work','main'].includes(hash)?hash:'top');
    el.scrollIntoView({behavior:!loaded||was||back?'instant':motion()});
    if(loaded && !back && el.id!=='top') {
     el.setAttribute('tabindex','-1');el.focus({preventScroll:true});
